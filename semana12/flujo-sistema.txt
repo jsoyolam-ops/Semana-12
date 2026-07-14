@@ -1,0 +1,6 @@
+1. Un ciudadano crea una causa en la plataforma.
+2. La causa queda registrada en la base de datos.
+3. Otros ciudadanos pueden revisar la causa y decidir apoyarla.
+4. Cada apoyo se registra y se suma al total de la petición.
+5. El sistema verifica que exista un número suficiente de apoyos.
+6. Se genera automáticamente un documento PDF con la petición formal.

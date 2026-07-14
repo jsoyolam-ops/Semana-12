@@ -1,0 +1,4 @@
+Automatización simple con n8n o Telegram:
+- Evento que activa la automatización: cuando se registra una nueva causa en la plataforma.
+- Mensaje que se envía: "Nueva causa creada en la plataforma".
+- Información que no debe enviarse por seguridad: cédulas, teléfonos, direcciones, comentarios sensibles o cualquier dato personal innecesario.
